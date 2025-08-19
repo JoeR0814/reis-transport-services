@@ -137,7 +137,7 @@ export default function Contact() {
 
 						<form onSubmit={handleSubmit} className='space-y-6'>
 							<div>
-								<label htmlFor='name' className='block text-sm font-medium text-gray-700 mb-1'>
+								<label htmlFor='name' className='block text-sm font-medium text-gray-600 mb-1'>
 									Full Name <span className='text-red-500'>*</span>
 								</label>
 								<input
@@ -325,17 +325,17 @@ export default function Contact() {
 							<h3 className='text-lg font-medium text-gray-900 mb-4'>Business Hours</h3>
 							<ul className='space-y-2'>
 								<li className='flex justify-between'>
-									<span className='text-gray-600'>Monday - Friday</span>
-									<span className='font-medium'>8:00 AM - 6:00 PM</span>
+									<span className='text-black'>Monday - sunday</span>
+									<span className='font-medium text-black'>6:00 AM - 8:00 PM</span>
 								</li>
-								<li className='flex justify-between'>
+								{/* <li className='flex justify-between'>
 									<span className='text-gray-600'>Saturday</span>
 									<span className='font-medium'>9:00 AM - 4:00 PM</span>
 								</li>
 								<li className='flex justify-between'>
 									<span className='text-gray-600'>Sunday</span>
 									<span className='font-medium'>Closed</span>
-								</li>
+								</li> */}
 							</ul>
 							<div className='mt-6'>
 								<Link
